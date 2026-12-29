@@ -91,6 +91,7 @@ Shared ground truth for evaluating testing and program-repair techniques.
 
 Measuring *when an AI testing verdict can be believed* — the frontier this list is most interested in.
 
+- [NeoMundi Station: n8n tool-failure experiment](https://station.neomundi.org/agentic-mission-001.html?lang=en) - Inspect a simulated tool failure alongside a signed model observation to distinguish the tool outcome from what the model reported.
 - [TrustLab](https://github.com/rollamadugu/trustlab) — Measures the "False-Confidence Gap" across AI oracles, self-healing, and LLM-as-judge, with a calibrated trust metric grounded in real mutation testing.
 - [Expected Calibration Error (ECE)](https://en.wikipedia.org/wiki/Calibration_(statistics)) — Background on whether a model's confidence matches its real accuracy; essential for trusting AI verdicts.
 
